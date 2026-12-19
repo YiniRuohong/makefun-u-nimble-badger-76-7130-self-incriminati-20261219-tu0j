@@ -1,0 +1,11 @@
+{
+  "name": "makefun-u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One self-incriminating software bug-report subject line.",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
